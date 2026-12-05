@@ -4,7 +4,7 @@
 </p>
 
 <!--  
-### Hi, I'm argon 👋
+### Hi, I'm Hyoga 👋
 
 I'm a Solutions Architect at [Classmethod](https://classmethod.jp/), focusing on building cloud and generative AI solutions with [AWS](https://aws.amazon.com/) and [Anthropic Claude](https://www.anthropic.com/claude).
 
@@ -21,8 +21,6 @@ I write about AWS, Claude, and my latest tech discoveries over on [Developers.IO
 
 ## 🚀 Projects
 
-- [project-name](https://github.com/argondev22/project-name) — 一行で価値を説明
-- [project-name](https://github.com/argondev22/project-name) — 一行で価値を説明 
 
 
 -->
